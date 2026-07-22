@@ -1,0 +1,1141 @@
+{
+  "model_type": "character_context_transliteration",
+  "train_rows_used": 120000,
+  "exact_entries": 119450,
+  "char_rules": 35,
+  "context_rules": 8154,
+  "validation": {
+    "rows": 20000,
+    "exact_match_accuracy": 0.6815,
+    "character_error_rate": 0.0302,
+    "examples": [
+      {
+        "russian": "а-а-а",
+        "target": "a-a-a",
+        "prediction": "a-a-a",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "а-ля фуршеты",
+        "target": "a-lya furshety",
+        "prediction": "a-lya furshety",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "ааков",
+        "target": "aakov",
+        "prediction": "aakov",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аамом",
+        "target": "aamom",
+        "prediction": "aammm",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аангичем",
+        "target": "aangitshem",
+        "prediction": "aangitshe",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "ааронова",
+        "target": "aaronova",
+        "prediction": "aaronova",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аароновою",
+        "target": "aaronovoyu",
+        "prediction": "aaronovoyu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аароновском",
+        "target": "aaronovskom",
+        "prediction": "aaronovskom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аароновцах",
+        "target": "aaronovtsakh",
+        "prediction": "aaronovtsakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аароновщинах",
+        "target": "aaronovshtshinakh",
+        "prediction": "aaronovshtshnakh",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аароновым жезлом",
+        "target": "aaronovym zhezlom",
+        "prediction": "aaronovym zhezlom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аахена",
+        "target": "aakhena",
+        "prediction": "aakhena",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аба-ванах",
+        "target": "aba-vanakh",
+        "prediction": "aba-vanakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаасами",
+        "target": "abaasami",
+        "prediction": "abaasami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаданец",
+        "target": "abadanets",
+        "prediction": "abadanets",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаданок",
+        "target": "abadanok",
+        "prediction": "abadanok",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаданской",
+        "target": "abadanskoy",
+        "prediction": "abadanskoy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаданце",
+        "target": "abadantse",
+        "prediction": "abadantse",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абажур",
+        "target": "abazhur",
+        "prediction": "abazhur",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абажурном",
+        "target": "abazhurnom",
+        "prediction": "abazhurnom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абажуром",
+        "target": "abazhurom",
+        "prediction": "abazhurom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абажурчиком",
+        "target": "abazhurtshikom",
+        "prediction": "abazhurtshkom",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абазией",
+        "target": "abaziyey",
+        "prediction": "abaziyy",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абазинка",
+        "target": "abazinka",
+        "prediction": "abazinka",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абазинок",
+        "target": "abazinok",
+        "prediction": "abazinok",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абазинской",
+        "target": "abazinskoy",
+        "prediction": "abazinskoy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абазой",
+        "target": "abazoy",
+        "prediction": "abazoy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абакан",
+        "target": "abakan",
+        "prediction": "abakan",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаком",
+        "target": "abakom",
+        "prediction": "abakom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абакосты",
+        "target": "abakosty",
+        "prediction": "abakosty",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абактинальные",
+        "target": "abaktinalnyye",
+        "prediction": "abaktinalnyy",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абакумычах",
+        "target": "abakumytshakh",
+        "prediction": "abakumytshkh",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абалкиной",
+        "target": "abalkinoy",
+        "prediction": "abalkinoy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абалонами",
+        "target": "abalonami",
+        "prediction": "abalonami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абандон",
+        "target": "abandon",
+        "prediction": "abandon",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абандонированиями",
+        "target": "abandonirovaniyami",
+        "prediction": "abandonirovaniyami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абанцев",
+        "target": "abantsev",
+        "prediction": "abantsev",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абарги",
+        "target": "abargi",
+        "prediction": "abargi",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абасири",
+        "target": "abasiri",
+        "prediction": "abasiri",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абатоны",
+        "target": "abatony",
+        "prediction": "abatony",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абатуровой",
+        "target": "abaturovoy",
+        "prediction": "abaturovoy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абах",
+        "target": "abakh",
+        "prediction": "abakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаши",
+        "target": "abashi",
+        "prediction": "abashi",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббасах",
+        "target": "abbasakh",
+        "prediction": "abbasakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббасидского",
+        "target": "abbasidskovo",
+        "prediction": "abbasidskovo",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббасы",
+        "target": "abbasy",
+        "prediction": "abbasy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббатисами",
+        "target": "abbatisami",
+        "prediction": "abbatisami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббатские",
+        "target": "abbatskiye",
+        "prediction": "abbatskiy",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аббатскою",
+        "target": "abbatskoyu",
+        "prediction": "abbatskoyu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббатству",
+        "target": "abbatstvu",
+        "prediction": "abbatstvu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббревиатурах",
+        "target": "abbreviaturakh",
+        "prediction": "abbreviaturakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббревиация",
+        "target": "abbreviatsiya",
+        "prediction": "abbreviatsiya",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббревиируем",
+        "target": "abbreviiruyem",
+        "prediction": "abbreviiruye",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аббревиируя",
+        "target": "abbreviiruya",
+        "prediction": "abbreviiruya",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абвером",
+        "target": "abverom",
+        "prediction": "abverom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абгалдыря",
+        "target": "abgaldyrya",
+        "prediction": "abgaldyrya",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абгомотопиею",
+        "target": "abgomotopiyeyu",
+        "prediction": "abgomotopiyyu",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абдалам",
+        "target": "abdalam",
+        "prediction": "abdalam",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдеритам",
+        "target": "abderitam",
+        "prediction": "abderitam",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдесте",
+        "target": "abdeste",
+        "prediction": "abdeste",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдикации",
+        "target": "abdikatsii",
+        "prediction": "abdikatsii",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоменами",
+        "target": "abdomenami",
+        "prediction": "abdomenami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоминальной",
+        "target": "abdominalnoy",
+        "prediction": "abdominalnoy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоминогистеротомией",
+        "target": "abdominogisterotomiyey",
+        "prediction": "abdominogisterotomiyy",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абдоминогистерэктомиею",
+        "target": "abdominogisterktomiyeyu",
+        "prediction": "abdominogisterkttomiyyu",
+        "exact": false,
+        "edit_distance": 2
+      },
+      {
+        "russian": "абдоминоперикардиостомии",
+        "target": "abdominoperikardiostomii",
+        "prediction": "abdominoperikardiostomii",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоминопластиками",
+        "target": "abdominoplastikami",
+        "prediction": "abdominoplastikami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоминоскопий",
+        "target": "abdominoskopiy",
+        "prediction": "abdominoskopiy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдраганах",
+        "target": "abdraganakh",
+        "prediction": "abdraganakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдуктантами",
+        "target": "abduktantami",
+        "prediction": "abduktantami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдукторами",
+        "target": "abduktorami",
+        "prediction": "abduktorami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдукций",
+        "target": "abduktsiy",
+        "prediction": "abduktsiy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдулах",
+        "target": "abdulakh",
+        "prediction": "abdulakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдуллу",
+        "target": "abdullu",
+        "prediction": "abdullu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абевегами",
+        "target": "abvgami",
+        "prediction": "abvvegami",
+        "exact": false,
+        "edit_distance": 2
+      },
+      {
+        "russian": "абевегедейкой",
+        "target": "abvgdykoy",
+        "prediction": "abvvegkdeykoy",
+        "exact": false,
+        "edit_distance": 4
+      },
+      {
+        "russian": "абелева группа",
+        "target": "abeleva gruppa",
+        "prediction": "abeleva gruppa",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абелевостей",
+        "target": "abelevostey",
+        "prediction": "abelevostey",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абелеву группу",
+        "target": "abelevu gruppu",
+        "prediction": "abelevu gruppu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абелевыми группами",
+        "target": "abelevymi gruppami",
+        "prediction": "abelevymi gruppami",
+        "exact": true,
+        "edit_distance": 0
+      }
+    ]
+  },
+  "test": {
+    "rows": 20000,
+    "exact_match_accuracy": 0.6831,
+    "character_error_rate": 0.0303,
+    "examples": [
+      {
+        "russian": "а-ля фуршет",
+        "target": "a-lya furshet",
+        "prediction": "a-lya furshee",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аа",
+        "target": "aa",
+        "prediction": "aa",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "ааком",
+        "target": "aakom",
+        "prediction": "aakom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "ааму",
+        "target": "aamu",
+        "prediction": "aamu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аангичи",
+        "target": "aangitshi",
+        "prediction": "aangitsh",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "ааронова жезла",
+        "target": "aaronova zhezla",
+        "prediction": "aaronova zhezla",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аароновская",
+        "target": "aaronovskaya",
+        "prediction": "aaronovskaya",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аароновскому",
+        "target": "aaronovskomu",
+        "prediction": "aaronovskomu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аароновце",
+        "target": "aaronovtse",
+        "prediction": "aaronovtse",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аароновщине",
+        "target": "aaronovshtshine",
+        "prediction": "aaronovshtshne",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аароновым согласием",
+        "target": "aaronovym soglasiyem",
+        "prediction": "aaronovym soglasiye",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аахене",
+        "target": "aakhene",
+        "prediction": "aakhene",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аба-ване",
+        "target": "aba-vane",
+        "prediction": "aba-vane",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаасах",
+        "target": "abaasakh",
+        "prediction": "abaasakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаданка",
+        "target": "abadanka",
+        "prediction": "abadanka",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаданом",
+        "target": "abadanom",
+        "prediction": "abadanom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаданском",
+        "target": "abadanskom",
+        "prediction": "abadanskom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абаданцев",
+        "target": "abadantsev",
+        "prediction": "abadantsev",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абажура",
+        "target": "abazhura",
+        "prediction": "abazhura",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абажурному",
+        "target": "abazhurnomu",
+        "prediction": "abazhurnomu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абажуру",
+        "target": "abazhuru",
+        "prediction": "abazhuru",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абажурчику",
+        "target": "abazhurtshiku",
+        "prediction": "abazhurtshku",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абазиею",
+        "target": "abaziyeyu",
+        "prediction": "abaziyyu",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абазинкам",
+        "target": "abazinkam",
+        "prediction": "abazinkam",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абазином",
+        "target": "abazinom",
+        "prediction": "abazinom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абазинском",
+        "target": "abazinskom",
+        "prediction": "abazinskom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абазом",
+        "target": "abazom",
+        "prediction": "abazom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абакана",
+        "target": "abakana",
+        "prediction": "abakana",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абакост",
+        "target": "abakost",
+        "prediction": "abakost",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абакою",
+        "target": "abakoyu",
+        "prediction": "abakoyu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абактинальный",
+        "target": "abaktinalnyy",
+        "prediction": "abaktinalnyy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абакумыче",
+        "target": "abakumytshe",
+        "prediction": "abakumytsh",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абалкиною",
+        "target": "abalkinoyu",
+        "prediction": "abalkinoyu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абалонах",
+        "target": "abalonakh",
+        "prediction": "abalonakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абандона",
+        "target": "abandona",
+        "prediction": "abandona",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абандонированиях",
+        "target": "abandonirovaniyakh",
+        "prediction": "abandonirovaniyakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абанцем",
+        "target": "abantsem",
+        "prediction": "abantsee",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абаргой",
+        "target": "abargoy",
+        "prediction": "abargoy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абатон",
+        "target": "abaton",
+        "prediction": "abaton",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абатур",
+        "target": "abatur",
+        "prediction": "abatur",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абатуровою",
+        "target": "abaturovoyu",
+        "prediction": "abaturovoyu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абачи",
+        "target": "abatshi",
+        "prediction": "abatsh",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абашой",
+        "target": "abashoy",
+        "prediction": "abashoy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббасе",
+        "target": "abbase",
+        "prediction": "abbase",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббасидское",
+        "target": "abbasidskoye",
+        "prediction": "abbasidskoy",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аббат",
+        "target": "abbat",
+        "prediction": "abbat",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббатисах",
+        "target": "abbatisakh",
+        "prediction": "abbatisakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббатский",
+        "target": "abbatskiy",
+        "prediction": "abbatskiy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббатскую",
+        "target": "abbatskuyu",
+        "prediction": "abbatskuyu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббату",
+        "target": "abbatu",
+        "prediction": "abbatu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббревиатуре",
+        "target": "abbreviature",
+        "prediction": "abbreviature",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббревиировав",
+        "target": "abbreviirovav",
+        "prediction": "abbreviirovav",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "аббревиируемый",
+        "target": "abbreviiruyemyy",
+        "prediction": "abbreviiruyemy",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "аббу",
+        "target": "abbu",
+        "prediction": "abbu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абвером",
+        "target": "abvrom",
+        "prediction": "abverom",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абгалдырям",
+        "target": "abgaldyryam",
+        "prediction": "abgaldyryam",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абгомотопии",
+        "target": "abgomotopii",
+        "prediction": "abgomotopii",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдалами",
+        "target": "abdalami",
+        "prediction": "abdalami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдеритами",
+        "target": "abderitami",
+        "prediction": "abderitami",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдестом",
+        "target": "abdestom",
+        "prediction": "abdestom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдикаций",
+        "target": "abdikatsiy",
+        "prediction": "abdikatsiy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоменах",
+        "target": "abdomenakh",
+        "prediction": "abdomenakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоминальном",
+        "target": "abdominalnom",
+        "prediction": "abdominalnom",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоминогистеротомиею",
+        "target": "abdominogisterotomiyeyu",
+        "prediction": "abdominogisterotomiyyu",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абдоминогистерэктомии",
+        "target": "abdominogisterktomii",
+        "prediction": "abdominogisterkttomii",
+        "exact": false,
+        "edit_distance": 1
+      },
+      {
+        "russian": "абдоминоперикардиостомий",
+        "target": "abdominoperikardiostomiy",
+        "prediction": "abdominoperikardiostomiy",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоминопластиках",
+        "target": "abdominoplastikakh",
+        "prediction": "abdominoplastikakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдоминоскопию",
+        "target": "abdominoskopiyu",
+        "prediction": "abdominoskopiyu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдрагане",
+        "target": "abdragane",
+        "prediction": "abdragane",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдуктантах",
+        "target": "abduktantakh",
+        "prediction": "abduktantakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдукторах",
+        "target": "abduktorakh",
+        "prediction": "abduktorakh",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдукцию",
+        "target": "abduktsiyu",
+        "prediction": "abduktsiyu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдуле",
+        "target": "abdule",
+        "prediction": "abdule",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абдуллы",
+        "target": "abdully",
+        "prediction": "abdully",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абевегах",
+        "target": "abvgakh",
+        "prediction": "abvvegakh",
+        "exact": false,
+        "edit_distance": 2
+      },
+      {
+        "russian": "абевегедейкою",
+        "target": "abvgdykoyu",
+        "prediction": "abvvegkdeykoyu",
+        "exact": false,
+        "edit_distance": 4
+      },
+      {
+        "russian": "абелева кольца",
+        "target": "abeleva koltsa",
+        "prediction": "abeleva koltsa",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абелевости",
+        "target": "abelevosti",
+        "prediction": "abelevosti",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абелеву кольцу",
+        "target": "abelevu koltsu",
+        "prediction": "abelevu koltsu",
+        "exact": true,
+        "edit_distance": 0
+      },
+      {
+        "russian": "абелевыми кольцами",
+        "target": "abelevymi koltsami",
+        "prediction": "abelevymi koltsami",
+        "exact": true,
+        "edit_distance": 0
+      }
+    ]
+  }
+}
