@@ -1,0 +1,4 @@
+pillow
+iuliia
+python-pptx
+jupyter

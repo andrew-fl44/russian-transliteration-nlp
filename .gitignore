@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.venv_deps/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large raw dataset (если он большой)
+data/raw/
+
+# Large datasets
+data/raw/
+data/processed/train.csv
+data/processed/transliteration_pairs.csv
